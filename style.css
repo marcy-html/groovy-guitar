@@ -1,0 +1,172 @@
+body{
+     font-family: "Open Sans", sans-serif;
+}
+.logo{
+    max-width: 275px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    padding: 20px;
+}
+#home-hero{
+    background-image: url(images/guitars.jpg);
+    height: 400px;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#home-hero h1{
+    text-align: center;
+    color: #FF00FE;
+    text-shadow: 2px 2px 2px black;
+    margin: 0;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.5);
+}
+h1{
+    text-align: center;
+    color: #f203eb;
+    font-size: 60px;
+}
+table{
+    border-collapse: collapse;
+    margin: 0 auto;
+    border: 5px solid #000000;
+
+}
+tr:nth-child(even) {
+    background-color: #eeeeee;
+}
+th{
+    background-color: #93278E;
+    color: white;
+    padding: 10px;
+    border-bottom: 5px solid #000000;
+
+}
+td{
+    border: 1px solid #dddddd;
+    padding: 10px;
+}
+input[type=submit]{
+    background-color: red;
+}
+input[type=text],
+input[type=email],
+input[type=tel]{
+    background-color: #eeeeee;
+}
+input[type=submit]{
+    background-color: yellow;
+    border-radius: 4px;
+}
+label{
+    float: left;
+    width: 8em;
+    padding-right: 1em;
+}
+input{
+    margin-bottom: 1em;
+    display: block;
+}
+input[type=submit]{
+    display: block;
+}
+input, textarea{
+    margin-bottom: 1em;
+    display: block;
+}
+textarea{
+    background-color: #eeeeee;
+}
+form{
+    border: 5px solid black;
+    padding: 30px;
+    background-color: rgb(240, 240, 240);
+    width: 400px;
+    margin: 20px auto;
+    font-family: sans-serif;
+}
+h2{
+    background-color: #93278E;
+    color: #eeeeee;
+    border-bottom: 3px solid #000000;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+main{
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 5px;
+}
+nav{
+    font-weight: bold;
+    background: linear-gradient(90deg,#fb5ba2 0%, #f203eb 25%, #411639 50%, #871e81 75%, #638d28 100%);
+    text-align: center;
+    line-height: 200%;
+    border-top: 0.5px solid #f203eb; 
+    border-bottom: 0.5px solid #f203eb; 
+}
+nav a:link{
+    color:white;
+}
+nav a:visited{
+    color:white;
+}
+nav a:hover{
+    color:#B6DCFF;
+}
+nav a:active{
+    color:#B6DCFF;
+}
+nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 10px;
+}
+nav li{
+    display: inline;
+    padding: 10px;
+}
+nav a{
+    text-decoration: none;
+}
+header{
+    background-color: #000000;
+}
+footer{
+    background: linear-gradient(90deg,#fb5ba2 0%, #f203eb 25%, #411639 50%, #871e81 75%, #638d28 100%);
+    border-top: 5px solid black; 
+    border-bottom: 5px solid black; 
+    text-align: center;
+    padding: 20px;
+}
+footer h3{
+    color: #f203eb
+}
+footer a{
+    text-decoration: none;
+    display: inline;
+    padding: 10px;
+}
+footer a:link{
+    color:yellow;
+}
+footer a:visited{
+    color:yellow;
+}
+footer a:hover{
+    color:yellow;
+}
+footer a:active{
+    color:yellow;
+}
+.float-right{
+    float: right;
+    max-width: 40%;
+    height: auto;
+    margin-left: 30px;
+}
+.footer-brand { color: #ff00ff; font-weight: bold; margin-bottom: 5; }
+.copyright { font-size: 0.7rem; color: white; margin-top: 10px; }
+.contactss { color: yellow; font-weight: bold; margin-bottom: 5;}
